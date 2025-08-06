@@ -41,7 +41,7 @@ public class D_test {
         if (score >= 0 && score <= 100) {
 
             /* 설명. +추가 조건에 따라 +부착 */
-            if (score == 100 | score >= 60 && score % 10 >= 5) {
+            if (score == 100 || score >= 60 && score % 10 >= 5) {
                 grade += "+";
             }
             System.out.println(name + "학생의 점수는 " + score + "점이고, 등급은 " + grade + "입니다.");
