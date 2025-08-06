@@ -49,6 +49,5 @@ public class D_test {
         } else {
             System.out.println("입력을 똑바로 해 주세요 김교수님!~");
         }
-
     }
 }
