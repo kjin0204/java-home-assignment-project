@@ -8,8 +8,10 @@ public class Application {
 //        a.testForExample2();
 
         B_nestedFor b = new B_nestedFor();
-        b.printGugudanFromTwoToNine();
+//        b.printGugudanFromTwoToNine();
+//        b.testForExample();
 
+        C_
 
     }
 }
