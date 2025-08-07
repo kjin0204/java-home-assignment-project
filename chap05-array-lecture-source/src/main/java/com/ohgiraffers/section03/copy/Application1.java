@@ -15,6 +15,7 @@ public class Application1 {
         copyArr[1] = 100;
         System.out.println(Arrays.toString(originArr));
 
+        /* 설명. 메소드에서 배열을 반환하지 않아도 된다는 것을 이해해보기 */
         testMethod(originArr);
         System.out.println("메소드 안에서의 변화가 반환하지 않아도 호출한 곳에 영향을 주는지: "
                 + originArr[0]);
