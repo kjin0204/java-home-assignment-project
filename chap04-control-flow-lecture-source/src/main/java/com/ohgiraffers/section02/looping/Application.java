@@ -11,7 +11,12 @@ public class Application {
 //        b.printGugudanFromTwoToNine();
 //        b.testForExample();
 
-        C_
+        C_while c = new C_while();
+//        c.testSimpleWhileStatement();
+//        c.testWhileExample();
 
+        D_doWhile d = new D_doWhile();
+//        d.testSimpleDoWhileStatement();
+        d.testDoWhileExample();
     }
 }
