@@ -41,6 +41,7 @@ public class Car {
             if (speed > 0) {
                 System.out.println("달리는 상태에서 시동을 끌 수 없습니다. 차를 우선 멈춰주세요.");
             } else {
+                this.isOn = false;
                 System.out.println("시동을 끕니다. 다시 운행하시려면 시동을 켜 주세요!");
             }
         } else {
