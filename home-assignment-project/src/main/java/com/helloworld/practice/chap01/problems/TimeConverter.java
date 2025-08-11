@@ -20,7 +20,12 @@ public class TimeConverter {
     public String convertSeconds(int seconds) {
 
         // 여기에 코드 작성(return 구문도 수정 필요하면 수정)
-        return "";
+        int houer = seconds / 3600;
+        int minute = (seconds % 3600) / 60;
+        int cSeconds = (seconds % 3600) % 60 ;
+
+        String answer = houer + "시간 " + minute + "분 " + cSeconds + "초입니다.";
+        return answer;
     }
 
     public static void main(String[] args) {
