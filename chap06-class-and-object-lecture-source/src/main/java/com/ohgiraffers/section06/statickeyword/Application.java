@@ -30,4 +30,5 @@ public class Application {
         System.out.println("static field: " + StaticTest.getStaticCount());
 
     }
+
 }
