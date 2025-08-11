@@ -1,5 +1,7 @@
 package com.helloworld.practice.chap03.problems;
 
+import java.util.Arrays;
+
 public class StudentGrade {
     private String name;        // 학생명
     private int[] scores;       // 점수들
@@ -33,7 +35,8 @@ public class StudentGrade {
     public double calculateAverage() {
 
         // 여기에 코드 작성(return 구문도 수정 필요하면 수정)
-        return 0.0;
+        double answer = Arrays.stream(scores).sum() / (double)scores.length;
+        return answer;
     }
 
     /**
@@ -47,7 +50,8 @@ public class StudentGrade {
     public int findHighestScore() {
 
         // 여기에 코드 작성(return 구문도 수정 필요하면 수정)
-        return 0;
+        int answer =  Arrays.stream(scores).max().getAsInt();
+        return answer;
     }
 
     public static void main(String[] args) {
