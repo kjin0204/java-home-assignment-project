@@ -27,7 +27,8 @@ public class CircleCalculator {
     public double calculateArea(double radius) {
 
         // 여기에 코드 작성(return 구문도 수정 필요하면 수정)
-        return 0.0;
+        double answer = radius * radius * 3.1459;
+        return answer;
     }
 
     public static void main(String[] args) {
